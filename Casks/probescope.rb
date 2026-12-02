@@ -1,6 +1,6 @@
 cask "probescope" do
-  version "0.1.0"
-  sha256 "8d788ffae4d7221407d7cc4821cc5c67b728d3a0d554e196efd5171fe7bf0cfc"
+  version "0.2.0"
+  sha256 "128a19f48eecaed8f9a0dfe9b79a6721adda8921fe5515abab73104b0431eb78"
 
   # Universal binary (Apple silicon + Intel), signed with a Developer ID and
   # notarized by Apple.
