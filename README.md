@@ -1,11 +1,14 @@
-# Homebrew tap for FX2 Logic
+# Homebrew tap for Probescope
 
 ```bash
-brew trust sdiricco/fx2-logic      # once, Homebrew requires it for third-party taps
-brew install --cask sdiricco/fx2-logic/fx2-logic
+brew trust sdiricco/probescope     # once, Homebrew requires it for third-party taps
+brew install --cask sdiricco/probescope/probescope
 ```
 
-Installs the app and `sigrok-cli`. Upgrade with `brew upgrade --cask fx2-logic`.
+Installs the app and `sigrok-cli`. Upgrade with `brew upgrade --cask probescope`.
 The app is signed with a Developer ID and notarized by Apple.
 
-FX2 Logic: https://sdiricco.github.io/fx2-logic/ · https://github.com/sdiricco/fx2-logic
+Probescope was called FX2 Logic until 0.1.0: `cask_renames.json` moves existing
+installs to the new name.
+
+Probescope: https://sdiricco.github.io/probescope/ · https://github.com/sdiricco/probescope
