@@ -11,7 +11,7 @@ cask "probescope" do
 
   # Acquisition goes through sigrok-cli (fx2lafw and the other sigrok drivers).
   depends_on formula: "sigrok-cli"
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Probescope.app"
 
